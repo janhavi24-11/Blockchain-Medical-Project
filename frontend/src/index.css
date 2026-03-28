@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply min-h-screen bg-slate-950 text-slate-200 antialiased;
+  }
+
+  #root {
+    @apply min-h-screen;
+  }
+}
+
+@layer components {
+  .app-shell {
+    @apply min-h-screen bg-slate-950 px-4 py-8 sm:px-6 lg:py-12;
+  }
+
+  .app-container {
+    @apply mx-auto w-full max-w-5xl space-y-6;
+  }
+
+  .surface-card {
+    @apply rounded-2xl border border-slate-800/80 bg-slate-900/70 p-5 sm:p-6 shadow-xl shadow-slate-950/40;
+  }
+
+  .section-title {
+    @apply text-xl font-semibold tracking-tight text-cyan-300;
+  }
+
+  .section-subtitle {
+    @apply text-sm text-slate-400;
+  }
+
+  .input-field {
+    @apply w-full rounded-lg border border-slate-700 bg-slate-800 px-3 py-2.5 text-sm text-slate-100 placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-cyan-500/40;
+  }
+
+  .btn-base {
+    @apply rounded-lg px-4 py-2 text-sm font-semibold transition-colors disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-primary {
+    @apply rounded-lg bg-cyan-600 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-cyan-500 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-positive {
+    @apply rounded-lg bg-green-600 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-green-500 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-danger {
+    @apply rounded-lg bg-red-600 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-red-500 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-warning {
+    @apply rounded-lg bg-yellow-600 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-yellow-500 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .muted-status {
+    @apply text-sm text-slate-300;
+  }
+}

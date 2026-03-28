@@ -1,0 +1,4 @@
+.exit
+await owner.sendTransaction({to: "0x233B04EC64AC0942F06a066715DEAA0450dDf55F", value: ethers.parseEther("10")})
+await owner.sendTransaction({to: "0x71a39FF6b9B29161A882F42ceCDB7E7894915565", value: ethers.parseEther("10")})
+const [owner] = await ethers.getSigners()
